@@ -1,0 +1,165 @@
+/* Arrow button styles */
+.arrow-btn {
+	background: #e0e7ff;
+	color: #333;
+	border: none;
+	border-radius: 4px;
+	padding: 6px 10px;
+	margin: 0 2px;
+	font-size: 1.1rem;
+	cursor: pointer;
+	transition: background 0.2s, color 0.2s;
+}
+.arrow-btn:disabled {
+	background: #f0f0f0;
+	color: #bbb;
+	cursor: not-allowed;
+}
+.arrow-btn:hover:not(:disabled) {
+	background: #b6c0ff;
+	color: #222;
+}
+/* ToDoList.css - Modern, clean style */
+
+.to-do-list {
+	max-width: 400px;
+	margin: 40px auto;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+	padding: 32px 24px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.to-do-list  {
+	font-size: 2rem;
+	font-weight: 600;
+	margin-bottom: 24px;
+	color: #333; 
+}
+
+.todo-input-group {
+	display: flex;
+	width: 100%;
+	margin-bottom: 20px;
+}
+
+.todo-input {
+	flex: 1;
+	padding: 10px 14px;
+	border: 1px solid #ddd;
+	border-radius: 6px 0 0 6px;
+	font-size: 1rem;
+	outline: none;
+	transition: border-color 0.2s;
+}
+.todo-input:focus {
+	border-color: #007bff;
+}
+
+.add-button {
+	padding: 10px 18px;
+	background: #007bff;
+	color: #fff;
+	border: none;
+	border-radius: 0 6px 6px 0;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.add-button:hover {
+	background: #0056b3;
+}
+
+/* .todo-list {
+	list-style: none;
+	padding: 0;
+	width: 100%;
+}
+
+.todo-item {
+	background: #f7f7f7;
+	margin-bottom: 12px;
+	padding: 12px 16px;
+	border-radius: 6px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	transition: box-shadow 0.2s;
+}
+.todo-item:hover {
+	box-shadow: 0 2px 8px rgba(0,123,255,0.08);
+} */
+
+.todo-text {
+	font-size: 1.05rem;
+	color: #444;
+}
+
+.todo-delete-btn {
+	background: #ff4d4f;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	padding: 6px 12px;
+	font-size: 0.95rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.todo-delete-btn:hover {
+	background: #d9363e;
+}
+
+.todo-empty {
+	color: #aaa;
+	font-size: 1rem;
+	text-align: center;
+	margin-top: 16px;
+}
+
+.todo-ol {
+  margin: 24px auto 0 auto;
+  padding: 0;
+  max-width: 400px;
+  list-style: decimal inside;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.todo-ol li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s;
+}
+
+/* Align task text to left and buttons to right */
+.todo-ol li > .todo-list {
+  flex: 1;
+  text-align: left;
+  font-size: 1.05rem;
+  color: #444;
+  /* Optional: add ellipsis for long tasks */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.todo-ol li > .btn-group {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.todo-ol li:last-child {
+  border-bottom: none;
+}
+
+.todo-ol li:hover {
+  background: #f6f8fa;
+}
